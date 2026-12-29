@@ -77,6 +77,7 @@ if let saved = UserDefaults.standard.string(forKey: "spot") {
 panel.orderFrontRegardless()
 mascot.greet()
 miniSky.place()
+wallView.update()
 
 let timer = Timer(timeInterval: 1.0 / 30.0, target: mascot,
                   selector: #selector(MascotView.tick), userInfo: nil, repeats: true)

@@ -19,6 +19,7 @@ func cover(_ link: String?) -> NSImage? {
                     covers[link] = image
                     skyView.needsDisplay = true
                     miniSky.needsDisplay = true
+                    wallView.needsDisplay = true
                 } else {
                     print("Cover failed:", link, error?.localizedDescription ?? "not an image")
                     // try again in a minute
@@ -174,6 +175,7 @@ class SkyView: NSView {
         }
         miniSky.place()
         miniSky.animate()
+        wallView.update()
     }
 
     func add(song: String, artist: String, album: String, buddy: MascotView) {
@@ -523,7 +525,7 @@ class MiniSky: NSView {
 
     // Stays at the top left of the desktop
     func place() {
-        guard !UserDefaults.standard.bool(forKey: "miniOff"),
+        guard !UserDefaults.standard.bool(forKey: "miniOff"), UserDefaults.standard.bool(forKey: "wallOff"),
               let area = NSScreen.main?.visibleFrame else {
             card.orderOut(nil)
             return

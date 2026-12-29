@@ -82,6 +82,7 @@ extension MascotView {
         add("Rediscover an artist", #selector(rediscover))
         add("Sky on desktop", #selector(toggleMiniSky), on: !UserDefaults.standard.bool(forKey: "miniOff"))
         add("Desktop sky size: \(miniSky.sizeName)", #selector(resizeMiniSky))
+        add("Constellation wallpaper", #selector(toggleWallpaper), on: !UserDefaults.standard.bool(forKey: "wallOff"))
         add("Reset music sky…", #selector(resetSky))
         menu.addItem(.separator())
         add("Festive hat", #selector(toggleHat), on: festive)
