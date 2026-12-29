@@ -1,5 +1,7 @@
 mascot
+build/
 build.txt
+error.txt
 .lock
 main
 main.cpp

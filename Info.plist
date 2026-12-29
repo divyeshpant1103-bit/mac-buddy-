@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleExecutable</key>
+    <string>mascot</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>CFBundleIdentifier</key>
+    <string>local.mascot</string>
+    <key>CFBundleName</key>
+    <string>Desktop Buddy</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Your buddy listens while you hold Control and Option.</string>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>Used to check your music player and the current browser tab.</string>
+</dict>
+</plist>
